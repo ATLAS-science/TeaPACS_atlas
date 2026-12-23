@@ -1,0 +1,5 @@
+# One row per edition of TeaPACS. Read by tools/import_items.py. own_number 0 = not known.
+n	year	own_number	host	dates	place	web
+1	2021	1	performance	November 2021	online	https://doi.org/10.1145/3543146.3547431
+2	2023	2	sigmetrics	June 19-23, 2023	Orlando, FL, USA	https://doi.org/10.1145/3626570.3626587
+3	2024	3	sigmetrics	June 14, 2024	Venice, Italy	https://teapacs.github.io/2024/

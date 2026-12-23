@@ -1,0 +1,10 @@
+# TeaPACS 2023 (2nd TeaPACS), held with SIGMETRICS 2023
+# source: https://doi.org/10.1145/3626570.3626587; https://dblp.org/rec/journals/sigmetrics/Casale23.html; https://dblp.org/rec/journals/sigmetrics/Krishnamurthy23.html; https://dblp.org/rec/journals/sigmetrics/Hajiesmaili23.html; https://dblp.org/rec/journals/sigmetrics/Scully23.html (read 2026-12-22)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp ids: dblp XML dump of 2026-12-21.
+@session Organizers | 
+@talk Organizing committee | Vittoria de Nitto Persone {Vittoria de Nitto Persone Dblpcaxdfdi} [organizer]; Y. C. Tay {Y. C. Tay Dblptxyctay} [organizer]
+@session Papers | 
+Performance evaluation teaching in the age of cloud computing | Giuliano Casale {Giuliano Casale Dblpbgxcdgf}
+Teaching Software Performance Evaluation to Undergrads: Lessons Learned and Challenges | Diwakar Krishnamurthy {Diwakar Krishnamurthy Dblpdgxdagc}
+Trade-off Analysis in Learning-augmented Algorithms with Societal Design Criteria | Mohammad H. Hajiesmaili {Mohammad H. Hajiesmaili Dblpejxhjbb}
+The Role of Advanced Math in Teaching Performance Modeling | Ziv Scully {Ziv Scully Dblpbccxdaha}
