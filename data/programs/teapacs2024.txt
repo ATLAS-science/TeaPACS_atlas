@@ -1,0 +1,9 @@
+# TeaPACS 2024 (3rd TeaPACS), held with SIGMETRICS 2024
+# source: https://teapacs.github.io/2024/; https://dblp.org/rec/journals/sigmetrics/Fiems24.html; https://dblp.org/rec/journals/sigmetrics/Meo24.html; https://dblp.org/rec/journals/sigmetrics/Abad24.html (read 2026-12-22)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp ids: dblp XML dump of 2026-12-21.
+@session Organizers | 
+@talk Organizing committee | Vittoria de Nitto Persone {Vittoria de Nitto Persone Dblpcaxdfdi} [organizer]; Y. C. Tay {Y. C. Tay Dblptxyctay} [organizer]
+@session Papers | 
+Teaching performance analysis: essential skills andlearning outcomes | Dieter Fiems {Dieter Fiems Dblpehxecjg}
+Why Should I Teach Performance Evaluation to Students in Networking? | Michela Meo {Michela Meo Dblpjixfdaf}
+How can we Teach Workload Modeling in CS Systems Classes? | Cristina L. Abad {Cristina L. Abad Dblpiixcic}

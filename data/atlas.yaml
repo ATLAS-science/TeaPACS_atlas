@@ -1,0 +1,22 @@
+# Settings of the TeaPACS atlas. Read by tools/build_atlas.py.
+id: teapacs
+short: "TeaPACS"
+name: "International Workshop on Teaching Performance Analysis of Computer Systems"
+edition_word: workshop
+repo: https://github.com/ATLAS-science/TeaPACS_atlas
+site: https://atlas-science.github.io/TeaPACS_atlas/
+intro: >-
+  Every circle is a person who took part in TeaPACS, the International Workshop on Teaching Performance Analysis of Computer Systems:
+  a workshop for teachers: how to explain to students why one computer system is faster than another.
+  It met with IFIP Performance in 2021 and with SIGMETRICS in 2023 and 2024.
+  A line joins two people who wrote a paper together; a thicker line means more joint papers.
+  The people are matched with dblp, the computer science bibliography, which gives every author an id of their own;
+  the papers come from the bulletin Performance Evaluation Review as listed by dblp (https://dblp.org/db/journals/sigmetrics/), the talks and organizers from the pages of the workshop.
+# e-mail for suggestions and corrections, coded (base64) so that robots do not collect it;
+# the page shows it only when the button "Suggestions & corrections" is pressed
+contact_code: ZGFuaWxhLmdvcm9kZWNreUBnbWFpbC5jb20=
+gaps: >-
+  Not complete yet: the talks without a paper.
+talks_note: >-
+  Keynotes, talks, posters, panels and organizers are shown with a label and counted apart from the papers; choose what to
+  see in the list “Show”.

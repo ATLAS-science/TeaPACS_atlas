@@ -1,0 +1,28 @@
+# Our own checked decisions about people. Read by tools/build_atlas.py.
+# Almost every person here is a dblp person (tools/import_items.py writes the dblp id of every
+# author), so write here only what dblp gets wrong.
+#
+# same:      these ids are ONE person
+# different: these ids are DIFFERENT people
+# info:      extra facts for one person
+
+same: []
+different: []
+info:
+# dblp ids, written by tools/import_items.py (do not edit by hand below this line)
+  - {id: name:cathy-h-xia-dblpxxcathyhxia, dblp: "x/CathyHXia"}
+  - {id: name:chee-wei-tan-dblpaexdada, dblp: "04/3030"}
+  - {id: name:cristina-l-abad-dblpiixcic, dblp: "88/282"}
+  - {id: name:dieter-fiems-dblpehxecjg, dblp: "47/4296"}
+  - {id: name:diwakar-krishnamurthy-dblpdgxdagc, dblp: "36/3062"}
+  - {id: name:giuliano-casale-dblpbgxcdgf, dblp: "16/2365"}
+  - {id: name:giuseppe-serazzi-dblpdbxcihi, dblp: "31/2878"}
+  - {id: name:jean-yves-le-boudec-dblplxjyleboudec, dblp: "l/JYLeBoudec"}
+  - {id: name:michela-meo-dblpjixfdaf, dblp: "98/5305"}
+  - {id: name:mohammad-h-hajiesmaili-dblpejxhjbb, dblp: "49/7911"}
+  - {id: name:mor-harchol-balter-dblpabxdjgh, dblp: "01/3967"}
+  - {id: name:nan-shan-chen-dblpgbxcgac, dblp: "61/2602"}
+  - {id: name:priya-natarajan-dblpccxjaid, dblp: "22/9083"}
+  - {id: name:vittoria-de-nitto-persone-dblpcaxdfdi, dblp: "20/3538"}
+  - {id: name:y-c-tay-dblptxyctay, dblp: "t/YCTay"}
+  - {id: name:ziv-scully-dblpbccxdaha, dblp: "122/3070"}

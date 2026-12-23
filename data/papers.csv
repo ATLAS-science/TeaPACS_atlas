@@ -1,0 +1,22 @@
+edition,year,kind,title,people,session,track,programme
+1,2021,session,Organizers,,,,teapacs2021.txt
+1,2021,talk,Organizing committee,Vittoria de Nitto Persone (organizer); Y. C. Tay (organizer),Organizers,,teapacs2021.txt
+1,2021,session,Papers,,,,teapacs2021.txt
+1,2021,paper,The most common queueing theory questions asked by computer systems practitioners,Mor Harchol-Balter; Ziv Scully,Papers,,teapacs2021.txt
+1,2021,paper,The Value of Cooperation: From AIMD to Flipped Classroom Teaching,Chee-Wei Tan,Papers,,teapacs2021.txt
+1,2021,paper,Teaching Performance Modeling via Software and Instructional Technology,Cathy H. Xia; Nan-shan Chen; Priya Natarajan,Papers,,teapacs2021.txt
+1,2021,paper,Performance Evaluation: A Preparation for Statistics and Data Science ?,Jean-Yves Le Boudec,Papers,,teapacs2021.txt
+1,2021,paper,Updating the Content of Performance Analysis Textbooks,Giuseppe Serazzi,Papers,,teapacs2021.txt
+2,2023,session,Organizers,,,,teapacs2023.txt
+2,2023,talk,Organizing committee,Vittoria de Nitto Persone (organizer); Y. C. Tay (organizer),Organizers,,teapacs2023.txt
+2,2023,session,Papers,,,,teapacs2023.txt
+2,2023,paper,Performance evaluation teaching in the age of cloud computing,Giuliano Casale,Papers,,teapacs2023.txt
+2,2023,paper,Teaching Software Performance Evaluation to Undergrads: Lessons Learned and Challenges,Diwakar Krishnamurthy,Papers,,teapacs2023.txt
+2,2023,paper,Trade-off Analysis in Learning-augmented Algorithms with Societal Design Criteria,Mohammad H. Hajiesmaili,Papers,,teapacs2023.txt
+2,2023,paper,The Role of Advanced Math in Teaching Performance Modeling,Ziv Scully,Papers,,teapacs2023.txt
+3,2024,session,Organizers,,,,teapacs2024.txt
+3,2024,talk,Organizing committee,Vittoria de Nitto Persone (organizer); Y. C. Tay (organizer),Organizers,,teapacs2024.txt
+3,2024,session,Papers,,,,teapacs2024.txt
+3,2024,paper,Teaching performance analysis: essential skills andlearning outcomes,Dieter Fiems,Papers,,teapacs2024.txt
+3,2024,paper,Why Should I Teach Performance Evaluation to Students in Networking?,Michela Meo,Papers,,teapacs2024.txt
+3,2024,paper,How can we Teach Workload Modeling in CS Systems Classes?,Cristina L. Abad,Papers,,teapacs2024.txt
